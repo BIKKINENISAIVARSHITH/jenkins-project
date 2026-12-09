@@ -19,7 +19,7 @@
     <packaging>war</packaging>
 
     <name>Springdemo</name>
-    <description>Aviz Academy - Jenkins CI/CD Demo with Spring Boot on AWS</description>
+    <description>learning mode - Jenkins CI/CD Demo with Spring Boot on AWS</description>
 
     <properties>
         <java.version>17</java.version>
